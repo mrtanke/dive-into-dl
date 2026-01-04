@@ -1,0 +1,46 @@
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+.venv/
+venv/
+ENV/
+env/
+.virtualenv/
+
+# Environment and credential files
+.env
+.env.*
+*.env
+*.env.*
+
+# Jupyter Notebook artifacts
+.ipynb_checkpoints/
+*.ipynb_save
+.profile
+
+# Editor settings
+.vscode/
+.idea/
+*.swp
+
+# Large binary exports inside any data folder
+data/**/*.zip
+data/**/*.tar
+data/**/*.tar.gz
+data/**/*.pth
+data/**/*.pt
+data/**/*.h5
+
+# Experiment outputs and logs
+outputs/
+logs/
